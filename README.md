@@ -1,5 +1,11 @@
 # 🎓 SIA — Smart Intelligent Assessment & B.Sc. Question Paper Studio
 
+<!-- portfolio-summary:start -->
+## Project overview
+**About:** AI-assisted B.Sc. question paper and model answer studio for educators, with syllabus tools, editable questions and document exports.
+**Live site:** [Open project](https://sia-smart-assessment.onrender.com)
+<!-- portfolio-summary:end -->
+
 > A modern, web application engineered for undergraduate university professors, examiners, and B.Sc. science students to structure, configure, and generate examination question papers and model answer keys with ease.
 
 ---
